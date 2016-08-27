@@ -1,6 +1,6 @@
 When first deploying the app, you'll need to fill some config vars.
 
-1. Go to manage.windowsazure.com
+1. Go to https://manage.windowsazure.com
 2. Select your domain
 3. Click on _Applications_ (top horizontal menu)
 4. Select _Applications my company owns_ (dropdown list) and confirm
