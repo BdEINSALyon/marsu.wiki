@@ -1,14 +1,14 @@
-Connect with bash
+### Connect with bash
 ```
 heroku run bash
 ```
 
-Open rails console
+### Open rails console
 ```
 rails console
 ```
 
-Start generating data 😄 
+### Start generating data 😄 
 ```ruby
 3.times do
   begin
